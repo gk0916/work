@@ -1,0 +1,41 @@
+{
+  "name": "duix-guiji-light",
+  "version": "0.3.0",
+  "description": "数字人实时渲染引擎",
+  "main": "dist/duix.min.js",
+  "scripts": {
+    "build": "rollup -c",
+    "pub": "gulp git && npm run build && gulp publish"
+  },
+  "author": "wangshounan <446091226@qq.com>",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/preset-env": "^7.22.10",
+    "@rollup/plugin-babel": "^6.0.3",
+    "@rollup/plugin-commonjs": "^25.0.4",
+    "@rollup/plugin-node-resolve": "^15.2.0",
+    "@rollup/plugin-replace": "^5.0.2",
+    "@rollup/plugin-terser": "^0.4.3",
+    "rollup": "^3.28.0"
+  },
+  "dependencies": {
+    "@microsoft/fetch-event-source": "^2.0.1",
+    "agora-rtc-sdk-ng": "4.20.2",
+    "gl-matrix": "^3.4.3",
+    "localforage": "^1.10.0",
+    "mqtt": "^4.3.7",
+    "webrtc-adapter": "^8.1.0"
+  },
+  "files": [
+    "dist/duix.min.js",
+    "dist/duix.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "http://wanghongliang@172.16.101.200/wanghongliang/RenderSDK.git"
+  },
+  "keywords": [
+    "digital human",
+    "realtime render"
+  ]
+}
